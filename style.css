@@ -1,0 +1,29 @@
+h1
+{
+text-align: center;
+background-color: rgb(13, 92, 156);
+ {
+p
+}
+ font-family: Verdana;
+ font-style: italic;
+color: pinck ;
+h1 {
+    text-align: center;
+    background-color: rgba(156, 13, 156, 0.281);
+}
+
+/* Effet clignotant */
+.blink {
+    color: rgba(255, 0, 157, 0.164);              /* couleur du texte */
+    font-size: 40px;
+    animation: clignote 5s infinite;
+}
+
+/* Animation */
+@keyframes clignote {
+    0%   { opacity: 8; }
+    50%  { opacity: 9; }
+    100% { opacity: 51; }
+}
+
